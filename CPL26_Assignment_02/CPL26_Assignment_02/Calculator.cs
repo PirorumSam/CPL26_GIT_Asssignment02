@@ -8,8 +8,8 @@ namespace CPL26_Assignment_02
 {
 	public enum SIGN
 	{
-		PLUS,
 		MINUS,
+		PLUS,
 		MULTIPLY,
 		DIVIDE
 	}
