@@ -19,6 +19,9 @@ namespace CPL26_Assignment_02
 		{
 			switch (sign)
 			{
+				case SIGN.DIVIDE:
+					if (arg2 == 0) return 0; 
+					return arg1 / arg2;      
 				default:
 					break;
 			}
