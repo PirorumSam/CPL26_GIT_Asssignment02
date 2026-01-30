@@ -19,6 +19,8 @@ namespace CPL26_Assignment_02
 		{
 			switch (sign)
 			{
+				case SIGN.MULTIPLY:
+					return arg1 * arg2; 
 				default:
 					break;
 			}
