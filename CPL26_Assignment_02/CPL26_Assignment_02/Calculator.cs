@@ -17,12 +17,15 @@ namespace CPL26_Assignment_02
 	{
 		public Double calculate(SIGN sign, Double arg1, Double arg2)
 		{
-			switch (sign)
-			{
-				default:
-					break;
-			}
-			return 0d;
+            switch (sign)
+            {
+                case SIGN.DIVIDE:
+                    if (arg2 == 0) return 0;
+                    return arg1 / arg2;
+                default:
+                    break;
+            }
+            return 0d;
 		}
 	}
 }
