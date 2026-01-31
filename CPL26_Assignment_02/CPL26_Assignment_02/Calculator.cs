@@ -25,14 +25,6 @@ namespace CPL26_Assignment_02
                     break;
             }
             return 0d;
-            switch (sign)
-            {
-                case SIGN.PLUS:
-                    return arg1 + arg2;
-                default:
-                    break;
-            }
-            return 0d;
 		}
 	}
 }
